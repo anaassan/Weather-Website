@@ -2,7 +2,44 @@
 const cityInput = document.getElementById("cityInput");
 const message = document.getElementById("message");
 
-function getWeatherInfo(code) {
+function getWeatherInfo(code) { function getWeatherInfo(code) {
+    if (code === 0) {
+        return {
+            text: "Clear Sky",
+            icon: "01d"
+        };
+    } else if ([1, 2, 3].includes(code)) {
+        return {
+            text: "Partly Cloudy",
+            icon: "02d"
+        };
+    } else if ([45, 48].includes(code)) {
+        return {
+            text: "Fog",
+            icon: "50d"
+        };
+    } else if ([51, 53, 55, 61, 63, 65].includes(code)) {
+        return {
+            text: "Rain",
+            icon: "10d"
+        };
+    } else if ([71, 73, 75].includes(code)) {
+        return {
+            text: "Snow",
+            icon: "13d"
+        };
+    } else if ([95, 96, 99].includes(code)) {
+        return {
+            text: "Thunderstorm",
+            icon: "11d"
+        };
+    }
+
+    return {
+        text: "Cloudy",
+        icon: "03d"
+    };
+}
 
     const weatherCodes = {
         0: ["Clear Sky", "☀️"],
@@ -110,7 +147,12 @@ async function getWeather() {
 cityInput.addEventListener("keydown", function(event) {
 
     if (event.key === "Enter") {
-        getWeather();
+        getWeather();const weatherInfo = getWeatherInfo(data.current.weather_code);
+
+document.getElementById("condition").textContent = weatherInfo.text;
+
+document.getElementById("weatherIcon").src =
+    `https://openweathermap.org/img/wn/${weatherInfo.icon}@2x.png`;
     }
 
 });
