@@ -1,0 +1,146 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.weather-container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h2 {
+    color: #3764bd;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #777;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.search-box button {
+    padding: 14px 18px;
+    background: #3764bd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #244a96;
+}
+
+#message {
+    text-align: center;
+    color: #d33;
+    margin-bottom: 15px;
+}
+
+.weather-card {
+    text-align: center;
+    background: #f1f6ff;
+    padding: 30px 20px;
+    border-radius: 15px;
+}
+
+.weather-icon {
+    font-size: 75px;
+    margin: 20px 0;
+}
+
+.weather-card h1 {
+    font-size: 55px;
+    color: #3764bd;
+}
+
+#condition {
+    color: #666;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.weather-details {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.detail {
+    flex: 1;
+    background: white;
+    padding: 20px 10px;
+    border-radius: 10px;
+}
+
+.detail span {
+    font-size: 28px;
+}
+
+.detail h3 {
+    margin: 10px 0;
+    color: #3764bd;
+}
+
+.detail p {
+    color: #777;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 25px;
+    color: #888;
+    font-size: 13px;
+}
+
+@media (max-width: 400px) {
+    .weather-container {
+        padding: 18px;
+    }
+
+    .search-box button {
+        padding: 12px;
+    }
+
+    .weather-card h1 {
+        font-size: 45px;
+    }
+}
